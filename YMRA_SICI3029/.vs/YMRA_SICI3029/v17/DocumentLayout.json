@@ -3,12 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\yeniel.resto\\source\\repos\\yenielresto\\YMRA-SICI3029\\YMRA_SICI3029\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{ECD6D81F-A701-4F1F-9608-32268EA8884C}|YMRA_SICI3029.csproj|c:\\users\\yeniel.resto\\source\\repos\\yenielresto\\ymra-sici3029\\ymra_sici3029\\calculatorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{ECD6D81F-A701-4F1F-9608-32268EA8884C}|YMRA_SICI3029.csproj|solutionrelative:calculatorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{ECD6D81F-A701-4F1F-9608-32268EA8884C}|YMRA_SICI3029.csproj|c:\\users\\yeniel.resto\\source\\repos\\yenielresto\\ymra-sici3029\\ymra_sici3029\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{ECD6D81F-A701-4F1F-9608-32268EA8884C}|YMRA_SICI3029.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECD6D81F-A701-4F1F-9608-32268EA8884C}|YMRA_SICI3029.csproj|c:\\users\\yeniel.resto\\source\\repos\\yenielresto\\ymra-sici3029\\ymra_sici3029\\newform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECD6D81F-A701-4F1F-9608-32268EA8884C}|YMRA_SICI3029.csproj|solutionrelative:newform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECD6D81F-A701-4F1F-9608-32268EA8884C}|YMRA_SICI3029.csproj|c:\\users\\yeniel.resto\\source\\repos\\yenielresto\\ymra-sici3029\\ymra_sici3029\\newform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{ECD6D81F-A701-4F1F-9608-32268EA8884C}|YMRA_SICI3029.csproj|solutionrelative:newform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECD6D81F-A701-4F1F-9608-32268EA8884C}|YMRA_SICI3029.csproj|c:\\users\\yeniel.resto\\source\\repos\\yenielresto\\ymra-sici3029\\ymra_sici3029\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECD6D81F-A701-4F1F-9608-32268EA8884C}|YMRA_SICI3029.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{ECD6D81F-A701-4F1F-9608-32268EA8884C}|YMRA_SICI3029.csproj|c:\\users\\yeniel.resto\\source\\repos\\yenielresto\\ymra-sici3029\\ymra_sici3029\\calculatorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{ECD6D81F-A701-4F1F-9608-32268EA8884C}|YMRA_SICI3029.csproj|solutionrelative:calculatorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECD6D81F-A701-4F1F-9608-32268EA8884C}|YMRA_SICI3029.csproj|c:\\users\\yeniel.resto\\source\\repos\\yenielresto\\ymra-sici3029\\ymra_sici3029\\calculatorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECD6D81F-A701-4F1F-9608-32268EA8884C}|YMRA_SICI3029.csproj|solutionrelative:calculatorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{ECD6D81F-A701-4F1F-9608-32268EA8884C}|YMRA_SICI3029.csproj|c:\\users\\yeniel.resto\\source\\repos\\yenielresto\\ymra-sici3029\\ymra_sici3029\\calculatorform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -30,15 +46,65 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\yeniel.resto\\source\\repos\\yenielresto\\YMRA-SICI3029\\YMRA_SICI3029\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\yeniel.resto\\source\\repos\\yenielresto\\YMRA-SICI3029\\YMRA_SICI3029\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAqwCQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T20:30:36.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\yeniel.resto\\source\\repos\\yenielresto\\YMRA-SICI3029\\YMRA_SICI3029\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\yeniel.resto\\source\\repos\\yenielresto\\YMRA-SICI3029\\YMRA_SICI3029\\MainForm.cs [Design]",
+              "RelativeToolTip": "MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T20:28:54.837Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NewForm.cs",
+              "DocumentMoniker": "C:\\Users\\yeniel.resto\\source\\repos\\yenielresto\\YMRA-SICI3029\\YMRA_SICI3029\\NewForm.cs",
+              "RelativeDocumentMoniker": "NewForm.cs",
+              "ToolTip": "C:\\Users\\yeniel.resto\\source\\repos\\yenielresto\\YMRA-SICI3029\\YMRA_SICI3029\\NewForm.cs",
+              "RelativeToolTip": "NewForm.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAqwEwAAABzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T20:20:42.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NewForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\yeniel.resto\\source\\repos\\yenielresto\\YMRA-SICI3029\\YMRA_SICI3029\\NewForm.cs",
+              "RelativeDocumentMoniker": "NewForm.cs",
+              "ToolTip": "C:\\Users\\yeniel.resto\\source\\repos\\yenielresto\\YMRA-SICI3029\\YMRA_SICI3029\\NewForm.cs [Design]",
+              "RelativeToolTip": "NewForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T20:13:50.596Z",
+              "EditorCaption": " [Design]"
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 6,
               "Title": "CalculatorForm.Designer.cs",
               "DocumentMoniker": "C:\\Users\\yeniel.resto\\source\\repos\\yenielresto\\YMRA-SICI3029\\YMRA_SICI3029\\CalculatorForm.Designer.cs",
               "RelativeDocumentMoniker": "CalculatorForm.Designer.cs",
@@ -51,20 +117,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
               "Title": "CalculatorForm.cs",
               "DocumentMoniker": "C:\\Users\\yeniel.resto\\source\\repos\\yenielresto\\YMRA-SICI3029\\YMRA_SICI3029\\CalculatorForm.cs",
               "RelativeDocumentMoniker": "CalculatorForm.cs",
               "ToolTip": "C:\\Users\\yeniel.resto\\source\\repos\\yenielresto\\YMRA-SICI3029\\YMRA_SICI3029\\CalculatorForm.cs",
               "RelativeToolTip": "CalculatorForm.cs",
-              "ViewState": "AgIAAAkBAAAAAAAAAAAswBABAAAuAAAAAAAAAA==",
+              "ViewState": "AgIAAAMBAAAAAAAAAAAwwMgAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-30T19:02:38.533Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "CalculatorForm.cs [Design]",
               "DocumentMoniker": "C:\\Users\\yeniel.resto\\source\\repos\\yenielresto\\YMRA-SICI3029\\YMRA_SICI3029\\CalculatorForm.cs",
               "RelativeDocumentMoniker": "CalculatorForm.cs",
@@ -76,7 +142,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 7,
               "Title": "StaffForm.cs [Design]",
               "DocumentMoniker": "C:\\Users\\yeniel.resto\\source\\repos\\yenielresto\\YMRA-SICI3029\\YMRA_SICI3029\\StaffForm.cs",
               "RelativeDocumentMoniker": "StaffForm.cs",
@@ -88,7 +154,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 8,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\yeniel.resto\\source\\repos\\yenielresto\\YMRA-SICI3029\\YMRA_SICI3029\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",

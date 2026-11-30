@@ -28,5 +28,13 @@ namespace YMRA_SICI3029
             CalculatorForm calculatorForm = new CalculatorForm();
             calculatorForm.Show();
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            using (NewForm form = new NewForm())
+            {
+                form.ShowDialog(this);
+            }
+        }
     }
 }
