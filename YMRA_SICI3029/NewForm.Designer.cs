@@ -76,7 +76,7 @@
             // revenueLabel
             // 
             this.revenueLabel.AutoSize = true;
-            this.revenueLabel.Location = new System.Drawing.Point(73, 131);
+            this.revenueLabel.Location = new System.Drawing.Point(101, 99);
             this.revenueLabel.Name = "revenueLabel";
             this.revenueLabel.Size = new System.Drawing.Size(0, 13);
             this.revenueLabel.TabIndex = 2;
