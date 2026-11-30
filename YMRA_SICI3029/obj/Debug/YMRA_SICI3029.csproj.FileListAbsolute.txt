@@ -1,0 +1,13 @@
+C:\Users\yeniel.resto\source\repos\yenielresto\YMRA-SICI3029\YMRA_SICI3029\bin\Debug\YMRA_SICI3029.exe.config
+C:\Users\yeniel.resto\source\repos\yenielresto\YMRA-SICI3029\YMRA_SICI3029\bin\Debug\YMRA_SICI3029.exe
+C:\Users\yeniel.resto\source\repos\yenielresto\YMRA-SICI3029\YMRA_SICI3029\bin\Debug\YMRA_SICI3029.pdb
+C:\Users\yeniel.resto\source\repos\yenielresto\YMRA-SICI3029\YMRA_SICI3029\obj\Debug\YMRA_SICI3029.csproj.AssemblyReference.cache
+C:\Users\yeniel.resto\source\repos\yenielresto\YMRA-SICI3029\YMRA_SICI3029\obj\Debug\YMRA_SICI3029.MainForm.resources
+C:\Users\yeniel.resto\source\repos\yenielresto\YMRA-SICI3029\YMRA_SICI3029\obj\Debug\YMRA_SICI3029.CalculatorForm.resources
+C:\Users\yeniel.resto\source\repos\yenielresto\YMRA-SICI3029\YMRA_SICI3029\obj\Debug\YMRA_SICI3029.Properties.Resources.resources
+C:\Users\yeniel.resto\source\repos\yenielresto\YMRA-SICI3029\YMRA_SICI3029\obj\Debug\YMRA_SICI3029.StaffForm.resources
+C:\Users\yeniel.resto\source\repos\yenielresto\YMRA-SICI3029\YMRA_SICI3029\obj\Debug\YMRA_SICI3029.csproj.GenerateResource.cache
+C:\Users\yeniel.resto\source\repos\yenielresto\YMRA-SICI3029\YMRA_SICI3029\obj\Debug\YMRA_SICI3029.csproj.CoreCompileInputs.cache
+C:\Users\yeniel.resto\source\repos\yenielresto\YMRA-SICI3029\YMRA_SICI3029\obj\Debug\YMRA_SICI3029.exe
+C:\Users\yeniel.resto\source\repos\yenielresto\YMRA-SICI3029\YMRA_SICI3029\obj\Debug\YMRA_SICI3029.pdb
+C:\Users\yeniel.resto\source\repos\yenielresto\YMRA-SICI3029\YMRA_SICI3029\obj\Debug\YMRA_SICI3029.exe.config

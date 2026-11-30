@@ -7,12 +7,23 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using System.Globalization;
+using System.IO;
+using System.Runtime.InteropServices;
 
 namespace YMRA_SICI3029
 {
     public partial class CalculatorForm : Form
     {
-       
+        private int months;
+        private int monthlyFee;
+        private int totalCost;
+        private string membershipType;
+
+        private const string transactionFolder = @"C:\HealthClub";
+        private const string transactionFile = @"C:\HealthClub\MembershipFeeFile.txt";
+
+
         public CalculatorForm()
         {
             InitializeComponent();
@@ -39,75 +50,102 @@ namespace YMRA_SICI3029
         }
 
         private void button1_Click(object sender, EventArgs e)
-        { 
-            int months;
-            int saMonthlyFee = 40;
-            int childMonthlyFee = 20;
-            int studentMonthlyFee = 25;
-            int seniorMonthlyFee = 30;
-
-            int pilatesMonthlyFee = 30;
-            int karateMonthlyFee = 10;
-            int personalTrainingMonthlyFee = 50;
-            int monthlyFee = 0;
-            int totalCost = 0;
-
-            if (FirstNameTB.Text == "" || LastNameTB.Text == "") {
-                MessageBox.Show("Please enter your first and last name.");
-                return;
+        {
+            if (CalculateFees())
+            {
+                Output(monthlyFee, totalCost);
             }
 
-            if(!int.TryParse(MonthsTextbox.Text, out months) || months < 1 || months > 24)
+        }
+        private bool CalculateFees()
+        {
+            //int saMonthlyFee = 40;
+            //int childMonthlyFee = 20;
+            //int studentMonthlyFee = 25;
+            //int seniorMonthlyFee = 30;
+
+            //int pilatesMonthlyFee = 30;
+            //int karateMonthlyFee = 10;
+            //int personalTrainingMonthlyFee = 50;
+
+
+            monthlyLabel.Text = string.Empty;
+            resultLabel.Text = string.Empty;
+
+
+            if (FirstNameTB.Text == "" || LastNameTB.Text == "")
+            {
+                MessageBox.Show("Please enter your first and last name.");
+                return false;
+            }
+
+            if (!int.TryParse(MonthsTextbox.Text, out months) || months < 1 || months > 24)
             {
                 MessageBox.Show("Please enter a valid number of months (1-24).");
-                return;
+                return false;
             }
 
 
-                if (int.TryParse(MonthsTextbox.Text, out months))
+            {
+                if (StudentRadioButton.Checked)
                 {
-                    if (StudentRadioButton.Checked)
-                    {
-
-                        monthlyFee += studentMonthlyFee;
-                    }
-                    else if (SeniorRadioButton.Checked)
-                    {
-                        monthlyFee += seniorMonthlyFee;
-                    }
-                    else if (ChildRadioButton.Checked)
-                    {
-                        monthlyFee += childMonthlyFee;
-                    }
-                    else if (saRadioButton.Checked)
-                    {
-                        monthlyFee += saMonthlyFee;
-                    }
-                    else
-                    {
-                        MessageBox.Show("Please select a membership type.");
-                    }
-                    //Optional
-
-                    if (PilatesCheckBox.Checked)
-                    {
-                        monthlyFee += pilatesMonthlyFee;
-                    }
-                    if (KarateCheckBox.Checked)
-                    {
-                        monthlyFee += karateMonthlyFee;
-                    }
-                    if (PersonalTrainingCheckBox.Checked)
-                    {
-                        monthlyFee += personalTrainingMonthlyFee;
-                    }
-
-                    totalCost = monthlyFee * months;
-                    monthlyLabel.Text = monthlyFee.ToString("c");
-                    resultLabel.Text = totalCost.ToString("c");
+                    membershipType = "Student";
+                    monthlyFee = 25;
                 }
+                else if (SeniorRadioButton.Checked)
+                {
+                    membershipType = "Senior";
+                    monthlyFee = 30;
+                }
+                else if (ChildRadioButton.Checked)
+                {
+
+                    membershipType = "Child";
+                    monthlyFee = 20;
+                }
+                else if (saRadioButton.Checked)
+                {
+                    membershipType = "Adult";
+                    monthlyFee = 40;
+                }
+                else
+                {
+                    MessageBox.Show("Please select a membership type.");
+                    return false;
+
+                }
+                //Optional
+
+                if (PilatesCheckBox.Checked)
+                {
+                    monthlyFee += 30;
+                }
+                if (KarateCheckBox.Checked)
+                {
+                    monthlyFee += 10;
+                }
+                if (PersonalTrainingCheckBox.Checked)
+                {
+                    monthlyFee += 50;
+                }
+
+                totalCost = monthlyFee * months;
+                return true;
+
+
             }
-                
+
+        }
+
+
+
+        private void Output(int monthlyFee, int totalCost)
+        {
+            monthlyLabel.Text = monthlyFee.ToString("C2");
+            resultLabel.Text = totalCost.ToString("C2");
+
+        }
+
 
 
         private void groupBox4_Enter(object sender, EventArgs e)
@@ -127,17 +165,139 @@ namespace YMRA_SICI3029
 
         private void clearButton_Click(object sender, EventArgs e)
         {
+            Clear();
+
+        }
+        private void Clear()
+        {
             this.MonthsTextbox.Clear();
             this.FirstNameTB.Clear();
             this.LastNameTB.Clear();
             this.monthlyLabel.Text = "";
             this.resultLabel.Text = "";
-
+            saRadioButton.Checked = false;
+            StudentRadioButton.Checked = false;
+            SeniorRadioButton.Checked = false;
+            ChildRadioButton.Checked = false;
+            PilatesCheckBox.Checked = false;
+            KarateCheckBox.Checked = false;
+            PersonalTrainingCheckBox.Checked = false;
+            FirstNameTB.Focus();
         }
 
         private void exitButton_Click(object sender, EventArgs e)
         {
             this.Close();
+        }
+
+        private void toolStripMenuItem1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void saveToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            MessageBox.Show("Saved");
+            SaveTransaction();
+        }
+        private void SaveTransaction()
+        {
+            if (!CalculateFees())
+            {
+                return;
+
+            }
+            Output(monthlyFee, totalCost);
+
+            string date = DateTime.Now.ToString("dd/MM/yyyy");
+            string line = date + "," +
+                CsvName(FirstNameTB.Text) + "," +
+                CsvName(LastNameTB.Text) + "," +
+                membershipType + "," +
+                PilatesCheckBox.Checked + "," +
+                KarateCheckBox.Checked + "," +
+                PersonalTrainingCheckBox.Checked + "," +
+                months + "," +
+                monthlyFee + "," +
+                totalCost;
+            try
+            {
+                Directory.CreateDirectory(transactionFolder);
+                if (!File.Exists(transactionFile))
+                {
+                    using (StreamWriter writer = File.CreateText(transactionFile))
+                    {
+                        writer.WriteLine("DATE,FIRSTNAME,LASTNAME,TYPE,PILATES,KARATE,TRAINER,MONTHS,MFEE,TOTAL");
+                        writer.WriteLine(line);
+                    }
+                }
+                else
+                {
+                    using (StreamWriter writer = File.AppendText(transactionFile))
+                    {
+                        writer.WriteLine(line);
+                    }
+                }
+                MessageBox.Show("Transaction saved.");
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
+        }
+
+        private string CsvName(string name)
+        {
+            return "\"" + name.Trim().Replace("\"", "\"\"") + "\"";
+        }
+
+        private void fileToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void openToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            
+
+        }
+
+
+        private void toolStripMenuItem1_Click_1(object sender, EventArgs e)
+        {
+
+        }
+
+        private void openToolStripMenuItem_Click_1(object sender, EventArgs e)
+        {
+            if (openFileDialog1.ShowDialog() != DialogResult.OK)
+            {
+                return;
+            }
+            string selectedFile = openFileDialog1.FileName;
+            MessageBox.Show("Openning Excel with:\n" + selectedFile);
+            try
+            {
+                Type excelType = Type.GetTypeFromProgID("Excel.Application");
+                if (excelType == null)
+                {
+                    MessageBox.Show("Excel not found");
+                    return;
+                }
+                dynamic excel = Activator.CreateInstance(excelType);
+                excel.Visible = true;
+                excel.Workbooks.OpenText(selectedFile,
+                    Origin: 65001, DataType: 1, Comma: true);
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Can't be opened" + ex.Message);
+            }
+        }
+
+        private void openFileDialog1_FileOk(object sender, CancelEventArgs e)
+        {
+
         }
     }
 }
